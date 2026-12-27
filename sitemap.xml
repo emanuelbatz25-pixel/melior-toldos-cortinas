@@ -1,9 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.melior.com.ar/</loc>
     <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.melior.com.ar/images/hero/hero-patio-toldo.jpg</image:loc>
+      <image:title>Toldo a medida instalado en galería exterior por MELIOR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.melior.com.ar/images/toldos/pergola-gennius-real.jpg</image:loc>
+      <image:title>Pérgola Gennius de aluminio con desagüe integrado — MELIOR Lanús</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.melior.com.ar/images/toldos/brazos-invisibles.jpg</image:loc>
+      <image:title>Toldo de brazos invisibles a medida en lona Dickson — MELIOR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.melior.com.ar/images/pvc/cerramiento-pvc.jpg</image:loc>
+      <image:title>Cerramiento vertical de PVC cristal transparente en galería — MELIOR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.melior.com.ar/images/rollers/cortina-dual-real.jpg</image:loc>
+      <image:title>Cortinas roller sistema dual y motorizado SOMFY — MELIOR</image:title>
+    </image:image>
   </url>
 </urlset>
